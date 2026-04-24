@@ -17,12 +17,16 @@ Currently working remotely for a US-based health-tech company, where I've spent 
 <td><img alt="Figma" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg"></td>
 </tr></table>
 
-<br>
+<hr>
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leogoulartoli&layout=compact&langs_count=7&theme=monokai"/>
-</div>
 
+
+<hr>
+
+<div align="center">
 <a href="http://www.leogoulartoli.com/" target="_blank"><img src="https://img.shields.io/badge/-Website-792DE4?style=for-the-badge&logoColor=white"></a>
 <a href="mailto:leogoulartoli@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/leonardo-goulart-de-oliveira/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+</div>
